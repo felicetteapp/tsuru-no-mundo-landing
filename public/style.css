@@ -63,6 +63,12 @@ main {
   flex-wrap: wrap;
 }
 
+.header .logo{
+  max-width: 100%;
+  max-height: 4rem;
+  vertical-align: middle;
+}
+
 .header nav ul {
   list-style: none;
   padding: 0;
