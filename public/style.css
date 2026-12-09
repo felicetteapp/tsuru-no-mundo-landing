@@ -163,6 +163,15 @@ footer.footer a:focus {
   font-size: 0.8rem;
 }
 
+.footer__video{
+  border: 0;
+  outline:none;
+  height: 4rem;
+  align-self: flex-start;
+  margin-left: -0.45rem;
+  margin-bottom:1rem;
+}
+
 .footer p {
   margin: 0 auto;
   line-height: 1;
