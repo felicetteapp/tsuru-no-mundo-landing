@@ -158,6 +158,10 @@ module.exports = {
           to: "style.css",
         },
         {
+          from: "public/js",
+          to: "js",
+        },
+        {
           from: "public/site.webmanifest",
           to: "site.webmanifest",
         },

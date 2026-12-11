@@ -568,6 +568,7 @@ table.home tbody tr td.number * {
 .detail-image-container {
   height: var(--size);
   width: var(--size);
+  position: relative;
 }
 
 .detail-image-container img {
@@ -575,6 +576,116 @@ table.home tbody tr td.number * {
   height: 100%;
   object-fit: contain;
 }
+
+@media (hover:none){
+  .detail-image-nav-button{
+    width:100%;
+    height:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:1rem;
+    color:var(--main-color-contrast);
+    text-decoration:none;
+    opacity:0;
+  }
+
+  .detail-image-nav-button:hover,
+  .detail-image-nav-button:active,
+  .detail-image-nav-button:focus{
+    opacity:1;
+    -webkit-tap-highlight-color: transparent;
+  }
+  
+
+  .detail-image-nav-button__container{
+    position:absolute;
+    top:0;
+    width:50%;
+    height:100%;
+  }
+
+  .detail-image-nav-button__container.previous{
+    left:0;
+  }
+
+  .detail-image-nav-button__container.previous .detail-image-nav-button{
+    justify-content:flex-start;  
+    background:linear-gradient(to left, rgba(255,255,255,0), var(--main-color));  
+  }
+
+  .detail-image-nav-button__container.next{
+    right:0;
+  }
+
+  .detail-image-nav-button__container.next .detail-image-nav-button{
+    justify-content:flex-end;    
+    background:linear-gradient(to right, rgba(255,255,255,0), var(--main-color));
+  }
+}
+
+@media (hover:hover){
+  .detail-image-nav-button {
+    position:absolute;
+    top: calc( var(--yPercent, 50%) - 2.5rem);
+    color: var(--main-color-contrast);
+    background-color: transparent;
+    padding:2rem;
+    font-size:1rem;
+    line-height:1rem;
+    text-decoration: none;
+    font-variation-settings:
+    "wdth" var(--wdth, 100),
+    "wght" var(--wght, 400);
+    transition: all 0.5s var(--default-easing), top 0;
+  }
+  
+  .detail-image-nav-button:hover,
+  .detail-image-nav-button:focus {
+    --wght: 800;
+  }
+  
+  .detail-image-nav-button__container:hover .detail-image-nav-button{
+    --wdth: 125;
+  }
+  .detail-image-nav-button__container{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.5s var(--default-easing);
+  }
+
+  .detail-image-nav-button__container:hover,
+  .detail-image-nav-button__container:focus-within{
+    opacity: 1;
+  }
+  
+  .detail-image-nav-button__container.previous{
+    left:0;
+    background: radial-gradient(circle at 0% var(--yPercent), var(--main-color) 10%, transparent 50%);
+    justify-content: flex-start;
+  }
+  
+  .detail-image-nav-button__container.previous .detail-image-nav-button{
+    padding-left: 0;
+  }
+  
+  .detail-image-nav-button__container.next{
+    right:0;
+    background: radial-gradient(circle at 100% var(--yPercent), var(--main-color) 10%, transparent 50%);
+    justify-content: flex-end;
+  }
+  
+  .detail-image-nav-button__container.next .detail-image-nav-button{
+    padding-right: 0;
+  }
+}
+
 
 @media (max-width: 1300px) {
   .detail-container {
