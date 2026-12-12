@@ -627,17 +627,17 @@ table.home tbody tr td.number * {
 @media (hover:hover){
   .detail-image-nav-button {
     position:absolute;
-    top: calc( var(--yPercent, 50%) - 2.5rem);
+    top: calc( var(--yPercent, 50%) - 3.5rem);
     color: var(--main-color-contrast);
     background-color: transparent;
-    padding:2rem;
+    padding:3rem;
     font-size:1rem;
     line-height:1rem;
     text-decoration: none;
     font-variation-settings:
     "wdth" var(--wdth, 100),
     "wght" var(--wght, 400);
-    transition: all 0.5s var(--default-easing), top 0;
+    transition: all 0.5s var(--default-easing), top 0s;
   }
   
   .detail-image-nav-button:hover,
