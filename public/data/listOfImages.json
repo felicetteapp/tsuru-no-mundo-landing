@@ -1,5 +1,32 @@
 [
   {
+    "number": 77,
+    "img": "img/tsurus/77.webp",
+    "fullSize": "img/tsurus/full/77.webp",
+    "thumbnail": "img/tsurus/thumbnails/77.webp",
+    "mainColor": "#e8e7e8",
+    "mainColorContrast": "#807981",
+    "location": "Estación Callao - Buenos Aires. Argentina"
+  },
+  {
+    "number": 76,
+    "img": "img/tsurus/76.webp",
+    "fullSize": "img/tsurus/full/76.webp",
+    "thumbnail": "img/tsurus/thumbnails/76.webp",
+    "mainColor": "#dbeaeb",
+    "mainColorContrast": "#2f878d",
+    "location": "Casa de Cultura Mario Quintana - Porto Alegre, RS. Brasil"
+  },
+  {
+    "number": 75,
+    "img": "img/tsurus/75.webp",
+    "fullSize": "img/tsurus/full/75.webp",
+    "thumbnail": "img/tsurus/thumbnails/75.webp",
+    "mainColor": "#e9e7e7",
+    "mainColorContrast": "#86787c",
+    "location": "Feria del Rastro - Madrid. España"
+  },
+  {
     "number": 74,
     "img": "img/tsurus/74.webp",
     "fullSize": "img/tsurus/full/74.webp",
