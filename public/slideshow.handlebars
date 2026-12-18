@@ -62,6 +62,7 @@ const data = [
         const tsuru = data[index];
         const img = new Image();
         slideshowDetails.style.setProperty("--main-color", tsuru.color);
+        document.body.style.setProperty('--main-color-contrast',tsuru.color);
         img.src = tsuru.thumbnail;
         gsap.set(nextSlideshowItem, { opacity: 0, "--blur": "1rem" });
         img.onload = () => {
