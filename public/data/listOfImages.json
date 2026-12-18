@@ -1,5 +1,32 @@
 [
   {
+    "number": 74,
+    "img": "img/tsurus/74.webp",
+    "fullSize": "img/tsurus/full/74.webp",
+    "thumbnail": "img/tsurus/thumbnails/74.webp",
+    "mainColor": "#ebe6e6",
+    "mainColorContrast": "#907672",
+    "location": "Museo Castillo Pittamiglio - Montevideo. Uruguay"
+  },
+  {
+    "number": 73,
+    "img": "img/tsurus/73.webp",
+    "fullSize": "img/tsurus/full/73.webp",
+    "thumbnail": "img/tsurus/thumbnails/73.webp",
+    "mainColor": "#ceedee",
+    "mainColorContrast": "#2b888a",
+    "location": "Plaza Quinto Centenario - Punta Arenas, Magallanes. Chile"
+  },
+  {
+    "number": 72,
+    "img": "img/tsurus/72.webp",
+    "fullSize": "img/tsurus/full/72.webp",
+    "thumbnail": "img/tsurus/thumbnails/72.webp",
+    "mainColor": "#e9e7e5",
+    "mainColorContrast": "#877971",
+    "location": "Museu Paranaense - Curitiba, PR. Brasil"
+  },
+  {
     "number": 71,
     "img": "img/tsurus/71.webp",
     "fullSize": "img/tsurus/full/71.webp",

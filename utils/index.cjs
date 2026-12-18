@@ -6,8 +6,8 @@ const sharp = require("sharp");
 const ColorThief = require("colorthief");
 const chroma = require("chroma-js");
 
-const tsuruFrom = 67;
-const tsuruTo = 71;
+const tsuruFrom = 72;
+const tsuruTo = 74;
 const tsurusInfo = getTsurusInfo();
 const listOfImages = [];
 
