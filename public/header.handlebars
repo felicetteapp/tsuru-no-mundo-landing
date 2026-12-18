@@ -9,8 +9,20 @@
   </div>
   <nav>
     <ul>
-      <li><a href="/">home</a></li>
-      <li><a href="/about">about</a></li>
+      <li>
+        {{#if isHome}}
+          <a href="/" class="active" aria-current="page">home</a>
+        {{else}}
+          <a href="/">home</a>
+        {{/if}}
+      </li>
+      <li>
+        {{#if isAbout}}
+          <a href="/about" class="active" aria-current="page">about</a>
+        {{else}}
+          <a href="/about">about</a>
+        {{/if}}
+      </li>
     </ul>
   </nav>
 </header>

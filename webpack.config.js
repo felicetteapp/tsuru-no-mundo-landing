@@ -16,7 +16,8 @@ Handlebars.registerHelper("pathFromRoot", function (relativePath) {
   return path.join("..", relativePath).replace(/\\/g, "/");
 });
 
-Handlebars.registerPartial("header", () =>
+Handlebars.registerPartial(
+  "header",
   fs.readFileSync(path.resolve(__dirname, "public/header.handlebars"), "utf8"),
 );
 
