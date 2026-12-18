@@ -1,5 +1,14 @@
 [
   {
+    "number": 78,
+    "img": "img/tsurus/78.webp",
+    "fullSize": "img/tsurus/full/78.webp",
+    "thumbnail": "img/tsurus/thumbnails/78.webp",
+    "mainColor": "#eae6e6",
+    "mainColorContrast": "#8b7774",
+    "location": "Ponte de ferro - Morretes, PR. Brasil"
+  },
+  {
     "number": 77,
     "img": "img/tsurus/77.webp",
     "fullSize": "img/tsurus/full/77.webp",
