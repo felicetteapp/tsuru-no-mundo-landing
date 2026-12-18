@@ -89,12 +89,9 @@ main {
 }
 
 .header nav ul li a.active {
-  --wdth: 125;
-  --wght: 800;
-  animation: generic-variation 0.5s var(--default-easing) both;
   font-variation-settings:
-    "wdth" 75,
-    "wght" 400;
+    "wdth" 125,
+    "wght" 800;
 }
 
 .header nav ul li a:hover,
