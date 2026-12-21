@@ -80,6 +80,7 @@ main {
   margin: 0;
   display: flex;
   gap: 1rem;
+  justify-content: space-between;
 }
 
 .header nav ul li a {
