@@ -239,6 +239,156 @@ footer.footer a:focus {
   overflow-x: hidden;
 }
 
+.map-container {
+  margin: 0 auto;
+  width: 100%;
+  height: var(--size);
+  max-width: calc(100svw);
+  overflow-x: hidden;
+  position: relative;
+}
+
+.map-tsuru-modal{
+  position:absolute;
+  left:1rem;
+  top:1rem;
+  transition:all 0.5s ease;
+  background:white;
+  padding:1rem;
+  max-width:calc(100% - 2rem);
+  max-height: calc( var(--size) - 2rem);
+  display:flex;
+  flex-wrap:wrap;
+  gap:1rem;
+}
+
+
+@media (orientation: portrait) {
+  .map-container{
+    height: 70svh;
+  }
+  .map-tsuru-modal{
+    flex-direction:column;
+    align-items:center;
+  }
+}
+
+
+.map-tsuru-img{
+  max-width: calc(var(--size)/2);
+  height:auto;
+}
+
+.map-tsuru-modal.visible{
+  opacity:1;
+}
+
+.map-tsuru-modal.hidden{
+  opacity:0;
+  pointer-events:none;
+}
+
+.map-tsuru-label {
+  display: flex;
+  column-gap: 1rem;
+  row-gap: 0;
+  align-items: baseline;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  flex:1;
+}
+
+.map-tsuru-label-container{
+  display:flex;
+  flex-direction:column;
+}
+
+.map-tsuru-label h3,
+.map-tsuru-label h4,
+.map-tsuru-label h5,
+.map-tsuru-label h6 {
+  font-size:1rem;
+  font-variation-settings:
+    "wdth" 75,
+    "wght" 800;
+  animation: generic-variation 0.5s var(--default-easing) both;
+}
+
+.map-tsuru-label h3 {
+  --wdth: 90;
+  --wght: 800;
+}
+.map-tsuru-label h4 {
+  --wdth: 10;
+  --wght: 700;
+}
+.map-tsuru-label h5 {
+  --wdth: 110;
+  --wght: 600;
+}
+
+.map-tsuru-label h6 {
+  --wdth: 125;
+  --wght: 500;
+}
+
+.map-tsuru-actions{
+  display:flex;
+  justify-content:space-between;
+}
+
+.map-tsuru-actions .see-more-button, .map-tsuru-actions .close-button{
+  font-family: "Anek Latin", sans-serif;
+  border:none;
+  outline:none;
+  background:none;
+  text-decoration:none;
+  color:black;
+}
+
+.map-tsuru-actions .see-more-button:hover, .map-tsuru-actions .close-button:hover{
+  text-decoration:underline;
+  cursor:pointer;
+}
+
+.map-tsuru-actions .see-more-button{
+  font-variation-settings:
+    "wdth" 120,
+    "wght" 400;
+}
+
+.map-tsuru-actions .close-button{
+  font-variation-settings:
+    "wdth" 90,
+    "wght" 400;}
+
+.map-popup{
+  position:relative;
+  white-space:nowrap;
+  display:flex;
+  flex-direction:column;
+}
+
+.map-popup-custom .mapboxgl-popup-content{
+  border:2px solid var(--color) !important;
+
+}
+
+
+.map-popup-custom.mapboxgl-popup-anchor-bottom .mapboxgl-popup-tip{
+  border-top-color: var(--color) !important;
+
+}
+
+.map-popup-custom.mapboxgl-popup-anchor-top .mapboxgl-popup-tip{
+  border-bottom-color: var(--color) !important;
+
+}
+
+.map-popup strong{
+  font-weight:800;
+}
+
 .view-mode-button-container {
   margin: 0 auto;
   width: 100%;

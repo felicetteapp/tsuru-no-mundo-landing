@@ -76,6 +76,21 @@ const compileGridPageTemplate = (handlebars, tsurus) => {
   return handlebars.compile(gridPageTemplateRaw)({ tsurus });
 };
 
+const compileMapPageTemplate = (handlebars, tsurus, mapboxAccessToken) => {
+  if (!mapboxAccessToken || mapboxAccessToken === "YOUR_MAPBOX_ACCESS_TOKEN") {
+    throw new Error(
+      "Set MAPBOX_ACCESS_TOKEN in your .env file to build the map page.",
+    );
+  }
+
+  const mapPageTemplateRaw = fs.readFileSync(
+    path.resolve(__dirname, "..", "public/map.handlebars"),
+    "utf8",
+  );
+
+  return handlebars.compile(mapPageTemplateRaw)({ tsurus, mapboxAccessToken });
+};
+
 const compileSlideshowPageTemplate = (handlebars, tsurus) => {
   const slideshowPageTemplateRaw = fs.readFileSync(
     path.resolve(__dirname, "..", "public/slideshow.handlebars"),
@@ -90,4 +105,5 @@ module.exports = {
   compileHomePageTemplate,
   compileGridPageTemplate,
   compileSlideshowPageTemplate,
+  compileMapPageTemplate,
 };

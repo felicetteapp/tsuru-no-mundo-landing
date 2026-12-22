@@ -1,4 +1,5 @@
 const path = require("path");
+require("dotenv").config();
 const HtmlWebpackPlugin = require("html-webpack-plugin");
 const { CleanWebpackPlugin } = require("clean-webpack-plugin");
 const CopyWebpackPlugin = require("copy-webpack-plugin");
@@ -7,6 +8,7 @@ const {
   compileHomePageTemplate,
   compileGridPageTemplate,
   compileSlideshowPageTemplate,
+  compileMapPageTemplate,
 } = require("./utils/tsurus.cjs");
 const fs = require("fs");
 const { compileDetailTemplate } = require("./utils/detail.js");
@@ -77,6 +79,16 @@ module.exports = {
     }),
     new HtmlWebpackPlugin({
       templateContent: () =>
+        compileMapPageTemplate(
+          Handlebars,
+          getTsurusInfo(),
+          process.env.MAPBOX_ACCESS_TOKEN,
+        ),
+      filename: "map.html",
+      inject: false,
+    }),
+    new HtmlWebpackPlugin({
+      templateContent: () =>
         compileSlideshowPageTemplate(Handlebars, getTsurusInfo()),
       filename: "slideshow.html",
       inject: false,
@@ -125,6 +137,10 @@ module.exports = {
           compilation.fileDependencies.add(
             path.resolve(__dirname, "public/home.handlebars"),
           );
+          compilation.fileDependencies.add(
+            path.resolve(__dirname, "public/map.handlebars"),
+          );
+          compilation.fileDependencies.add(path.resolve(__dirname, ".env"));
           compilation.fileDependencies.add(
             path.resolve(__dirname, "public/about.handlebars"),
           );

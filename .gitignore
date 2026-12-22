@@ -73,3 +73,4 @@ data/imgs/
 
 dist/
 public/img/tsurus/.DS_Store
+.vscode/settings.json

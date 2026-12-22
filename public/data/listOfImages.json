@@ -1,5 +1,50 @@
 [
   {
+    "number": 83,
+    "img": "img/tsurus/83.webp",
+    "fullSize": "img/tsurus/full/83.webp",
+    "thumbnail": "img/tsurus/thumbnails/83.webp",
+    "mainColor": "#e8e7e6",
+    "mainColorContrast": "#827a74",
+    "location": "Paraty, RJ. Brasil"
+  },
+  {
+    "number": 82,
+    "img": "img/tsurus/82.webp",
+    "fullSize": "img/tsurus/full/82.webp",
+    "thumbnail": "img/tsurus/thumbnails/82.webp",
+    "mainColor": "#e9e7e7",
+    "mainColorContrast": "#85797c",
+    "location": "Mineirão - Belo Horizonte, MG. Brasil"
+  },
+  {
+    "number": 81,
+    "img": "img/tsurus/81.webp",
+    "fullSize": "img/tsurus/full/81.webp",
+    "thumbnail": "img/tsurus/thumbnails/81.webp",
+    "mainColor": "#e7e7e7",
+    "mainColorContrast": "#7a7c7b",
+    "location": "Matinhos, PR. Brasil"
+  },
+  {
+    "number": 80,
+    "img": "img/tsurus/80.webp",
+    "fullSize": "img/tsurus/full/80.webp",
+    "thumbnail": "img/tsurus/thumbnails/80.webp",
+    "mainColor": "#e8e7e8",
+    "mainColorContrast": "#7e7a81",
+    "location": "Arc de Triomphe - Paris. France"
+  },
+  {
+    "number": 79,
+    "img": "img/tsurus/79.webp",
+    "fullSize": "img/tsurus/full/79.webp",
+    "thumbnail": "img/tsurus/thumbnails/79.webp",
+    "mainColor": "#e1e9e9",
+    "mainColorContrast": "#6a8081",
+    "location": "Parque Barigüi - Curitiba, PR. Brasil"
+  },
+  {
     "number": 78,
     "img": "img/tsurus/78.webp",
     "fullSize": "img/tsurus/full/78.webp",

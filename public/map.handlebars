@@ -1,0 +1,247 @@
+{{#> layout isHome=true}}
+<div class="view-mode-button-container">
+    View as:
+    <a href="/">list</a>
+    <a href="/slideshow">slideshow</a>
+</div>
+<div class="map-container">
+    <div id="map" style="position: absolute; top: 0; bottom: 0; width: 100%;"></div>
+    <div class="map-tsuru-modal hidden">
+        <img class="map-tsuru-img">
+        <div class="map-tsuru-label-container">
+            <strong class="map-tsuru-label-number"></strong>
+            <section class="map-tsuru-label"></section>
+            <section class="map-tsuru-actions">
+                <a href="" target="_blank" rel="noopener" class="see-more-button">SEE MORE</a>
+                <button class="close-button">CLOSE</button>
+            </section>
+        </div>
+    </div>
+</div>
+<link href="https://api.mapbox.com/mapbox-gl-js/v3.37.0/mapbox-gl.css" rel="stylesheet">
+<script src="https://api.mapbox.com/mapbox-gl-js/v3.37.0/mapbox-gl.js"></script>
+<script>
+
+    const data = [
+        {{#each tsurus}}
+        { number: "{{paddedNumber}}", location: "{{location.raw}}", thumbnail: "{{pathFromRoot img}}", color: "{{mainColorContrast}}", textColor: "{{mainColor}}", coordinates:"{{coordinates}}",tsuruColor:"{{tsuruColor}}",},
+        {{/each}}
+    ];
+
+    const modal = document.querySelector('.map-tsuru-modal');
+    const modalImg = modal.querySelector('.map-tsuru-img');
+    const modalLabel = modal.querySelector('.map-tsuru-label');
+    const modalNumber = modal.querySelector('.map-tsuru-label-number');
+    const modalCloseButton = modal.querySelector('.close-button');
+    const modalSeeMoreButton = modal.querySelector('.see-more-button');
+
+    function parseLocation(location) {
+        let country, city, region, detailedLocation;
+
+        const dotParts = location.split(".");
+        country = dotParts.pop().trim();
+
+        const nonCountryPart = dotParts.join(".").trim();
+        const dashParts = nonCountryPart.split(" - ");
+
+        let cityWithRegion;
+
+        if (dashParts.length === 2) {
+            detailedLocation = dashParts[0].trim();
+            cityWithRegion = dashParts[1].trim();
+        } else {
+            cityWithRegion = nonCountryPart;
+        }
+
+        const cityRegionParts = cityWithRegion.split(",");
+        if (cityRegionParts.length === 2) {
+            city = cityRegionParts[0].trim();
+            region = cityRegionParts[1].trim();
+        } else {
+            city = cityWithRegion.trim();
+        }
+
+        return {
+            country,
+            city,
+            region,
+            detailedLocation,
+            raw: location,
+        };
+    }
+
+    const openTsuruModal = (number) => {
+        const modalData = data.find(({ number: tNumber }) => number === tNumber);
+
+        let locationtext = '';
+
+        const parsedLocation = parseLocation(modalData.location);
+
+        modalSeeMoreButton.setAttribute('href', `${window.location.origin}/tsurus/${Number(modalData.number)}`);
+
+        if (parsedLocation.detailedLocation) {
+            locationtext += `<h3>${parsedLocation.detailedLocation}</h3>`
+        }
+        if (parsedLocation.city) {
+            locationtext += `<h4>${parsedLocation.city}</h4>`
+        }
+        if (parsedLocation.region) {
+            locationtext += `<h5>${parsedLocation.region}</h5>`
+        }
+        if (parsedLocation.country) {
+            locationtext += `<h6>&lt;${parsedLocation.country}&gt;</h6>`
+        }
+
+        modalImg.src = modalData.thumbnail;
+        modalLabel.innerHTML = locationtext;
+        modalNumber.textContent = modalData.number;
+
+        modal.classList.remove('hidden');
+        modal.classList.add('visible')
+    }
+
+    const closeTsuruModal = () => {
+        modal.classList.remove('visible');
+        modal.classList.add('hidden');
+    }
+
+    modalCloseButton.addEventListener('click', closeTsuruModal);
+
+    let hoveredPlace;
+
+    const map = new mapboxgl.Map({
+        accessToken: '{{mapboxAccessToken}}',
+        container: 'map',
+        center: [-49.271398, -25.429704],
+        zoom: 12,
+    });
+
+    const tsurusWithCoords = data.filter(
+        (tsuru) =>
+            tsuru.coordinates !== ""
+
+    );
+
+    const parseCoords = (coords) => {
+        const parts = coords.split(',');
+        parts.reverse();
+
+        return parts.map(Number);
+    }
+
+    const tsurusFeatures = tsurusWithCoords.map(
+        (tsuru) => {
+            const parsedCoords = parseCoords(tsuru.coordinates);
+            return {
+                'type': 'Feature',
+                'geometry': {
+                    'type': 'Point',
+                    'coordinates': parsedCoords,
+                },
+                'properties': {
+                    'number': tsuru.number,
+                    'bgcolor': tsuru.tsuruColor ? tsuru.color : tsuru.textColor,
+                    'color': tsuru.tsuruColor || tsuru.color,
+                    'thumbnail': tsuru.thumbnail
+                }
+            }
+        }
+    )
+
+
+    const myGeojsonData = {
+        'type': 'FeatureCollection',
+        'features': tsurusFeatures
+    }
+
+    map.on('styledata', function () {
+        if (map.isStyleLoaded()) {
+            map.loadImage('../img/tsuru-icon.png', (error, image) => {
+                if (error) throw error;
+                map.addImage('tsuru-icon', image, { sdf: true });
+
+                map.addSource('tsurus', {
+                    'type': 'geojson',
+                    'data': myGeojsonData
+                });
+
+                map.addLayer({
+                    id: 'city-label-bg',
+                    type: 'circle',
+                    slot: 'middle',
+                    source: 'tsurus',
+                    paint: {
+                        'circle-radius': 15,
+                        'circle-color': ['get', 'bgcolor'],
+                        'circle-blur': 1
+                    }
+                });
+
+
+                map.addLayer({
+                    id: 'city-label',
+                    type: 'symbol',
+                    source: 'tsurus',
+                    layout: {
+                        'icon-offset': [-0.3, -10],
+                        'icon-anchor': 'center',
+                        'icon-allow-overlap': true,
+                        'icon-image': 'tsuru-icon',
+                        'icon-size': 1,
+                    },
+                    paint: {
+                        'icon-halo-color': ['get', 'bgcolor'],
+                        'icon-halo-width': 4,
+                        'icon-ignore-placement': true,
+                        'icon-color': ['get', 'color']
+                    }
+                });
+
+
+
+                map.addInteraction('poi-click', {
+                    type: 'click',
+                    target: {
+                        layerId: 'city-label',
+                    },
+                    handler(e) {
+                        openTsuruModal(e.feature.properties.number);
+                    }
+                });
+
+                const popup = new mapboxgl.Popup({
+                    closeButton: false,
+                    closeOnClick: false,
+                    className: 'map-popup-custom'
+                });
+
+
+                map.addInteraction('state-fills-mousemove', {
+                    type: 'mousemove',
+                    target: {
+                        layerId: 'city-label',
+                    },
+                    handler: (e) => {
+                        document.documentElement.style.setProperty('--color', e.feature.properties.color);
+                        popup
+                            .setLngLat(e.lngLat)
+                            .setHTML(
+                                `<div class="map-popup">
+                                     <img src="${e.feature.properties.thumbnail}" width="100" height="100">
+                                     <strong>#${e.feature.properties.number}</strong>
+                                 </div>`
+                            )
+                            .addTo(map);
+                    }
+                });
+
+                map.on('mouseleave', 'city-label', () => {
+                    popup.remove();
+                });
+            });
+
+        }
+    });
+
+</script>
+{{/layout}}
