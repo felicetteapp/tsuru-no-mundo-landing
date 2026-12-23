@@ -102,12 +102,12 @@ module.exports = {
         tsuru.number === biggerNumber ? smallerNumber : tsuru.number + 1;
 
       tsuru.previous = {
-        number: previousTsuruNumber,
+        number: previousTsuruNumber.toString().padStart(3, "0"),
         url: `/tsurus/${previousTsuruNumber}`,
       };
 
       tsuru.next = {
-        number: nextTsuruNumber,
+        number: nextTsuruNumber.toString().padStart(3, "0"),
         url: `/tsurus/${nextTsuruNumber}`,
       };
 

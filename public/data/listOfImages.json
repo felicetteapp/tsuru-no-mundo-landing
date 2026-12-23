@@ -1,5 +1,338 @@
 [
   {
+    "number": 120,
+    "img": "img/tsurus/120.webp",
+    "fullSize": "img/tsurus/full/120.webp",
+    "thumbnail": "img/tsurus/thumbnails/120.webp",
+    "mainColor": "#e3e8e9",
+    "mainColorContrast": "#678083",
+    "location": "Curitiba, PR. Brasil"
+  },
+  {
+    "number": 119,
+    "img": "img/tsurus/119.webp",
+    "fullSize": "img/tsurus/full/119.webp",
+    "thumbnail": "img/tsurus/thumbnails/119.webp",
+    "mainColor": "#e8e7e6",
+    "mainColorContrast": "#817a77",
+    "location": "Viaduto Otávio Rocha - Porto Alegre, RS. Brasil"
+  },
+  {
+    "number": 118,
+    "img": "img/tsurus/118.webp",
+    "fullSize": "img/tsurus/full/118.webp",
+    "thumbnail": "img/tsurus/thumbnails/118.webp",
+    "mainColor": "#d1ecf1",
+    "mainColorContrast": "#378693",
+    "location": "Museo Nacional de Bellas Artes - Buenos Aires. Argentina"
+  },
+  {
+    "number": 117,
+    "img": "img/tsurus/117.webp",
+    "fullSize": "img/tsurus/full/117.webp",
+    "thumbnail": "img/tsurus/thumbnails/117.webp",
+    "mainColor": "#e1e8ea",
+    "mainColorContrast": "#658085",
+    "location": "Punta Arenas, Magallanes. Chile"
+  },
+  {
+    "number": 116,
+    "img": "img/tsurus/116.webp",
+    "fullSize": "img/tsurus/full/116.webp",
+    "thumbnail": "img/tsurus/thumbnails/116.webp",
+    "mainColor": "#e9e7e7",
+    "mainColorContrast": "#857978",
+    "location": "Escadaria 24 de Maio - Porto Alegre, RS. Brasil"
+  },
+  {
+    "number": 115,
+    "img": "img/tsurus/115.webp",
+    "fullSize": "img/tsurus/full/115.webp",
+    "thumbnail": "img/tsurus/thumbnails/115.webp",
+    "mainColor": "#e9e7e7",
+    "mainColorContrast": "#84797d",
+    "location": "Museu Egípcio e Rosacruz - Curitiba, PR. Brasil"
+  },
+  {
+    "number": 114,
+    "img": "img/tsurus/114.webp",
+    "fullSize": "img/tsurus/full/114.webp",
+    "thumbnail": "img/tsurus/thumbnails/114.webp",
+    "mainColor": "#ddeaea",
+    "mainColorContrast": "#618184",
+    "location": "Floralis Genérica - Buenos Aires. Argentina"
+  },
+  {
+    "number": 113,
+    "img": "img/tsurus/113.webp",
+    "fullSize": "img/tsurus/full/113.webp",
+    "thumbnail": "img/tsurus/thumbnails/113.webp",
+    "mainColor": "#eae6e7",
+    "mainColorContrast": "#8b7778",
+    "location": "Novo MASP - São Paulo, SP. Brasil"
+  },
+  {
+    "number": 112,
+    "img": "img/tsurus/112.webp",
+    "fullSize": "img/tsurus/full/112.webp",
+    "thumbnail": "img/tsurus/thumbnails/112.webp",
+    "mainColor": "#e5e8e8",
+    "mainColorContrast": "#737e7f",
+    "location": "Ushuaia, Tierra del Fuego. Argentina"
+  },
+  {
+    "number": 111,
+    "img": "img/tsurus/111.webp",
+    "fullSize": "img/tsurus/full/111.webp",
+    "thumbnail": "img/tsurus/thumbnails/111.webp",
+    "mainColor": "#eae7e5",
+    "mainColorContrast": "#897872",
+    "location": "Plaza de la Constitución - Montevideo. Uruguay"
+  },
+  {
+    "number": 110,
+    "img": "img/tsurus/110.webp",
+    "fullSize": "img/tsurus/full/110.webp",
+    "thumbnail": "img/tsurus/thumbnails/110.webp",
+    "mainColor": "#e9e6e6",
+    "mainColorContrast": "#887878",
+    "location": "Parque Moinhos de Vento - Porto Alegre, RS. Brasil"
+  },
+  {
+    "number": 109,
+    "img": "img/tsurus/109.webp",
+    "fullSize": "img/tsurus/full/109.webp",
+    "thumbnail": "img/tsurus/thumbnails/109.webp",
+    "mainColor": "#e9e7e4",
+    "mainColorContrast": "#817b71",
+    "location": "Portal do Bosque do Alemão"
+  },
+  {
+    "number": 108,
+    "img": "img/tsurus/108.webp",
+    "fullSize": "img/tsurus/full/108.webp",
+    "thumbnail": "img/tsurus/thumbnails/108.webp",
+    "mainColor": "#e8e7e8",
+    "mainColorContrast": "#7f7a7f",
+    "location": "Museo Acatushún - Tierra del Fuego. Argentina"
+  },
+  {
+    "number": 107,
+    "img": "img/tsurus/107.webp",
+    "fullSize": "img/tsurus/full/107.webp",
+    "thumbnail": "img/tsurus/thumbnails/107.webp",
+    "mainColor": "#e9e7e4",
+    "mainColorContrast": "#867a6b",
+    "location": "Reloj de Flores - Viña del Mar, Valparaíso. Chile"
+  },
+  {
+    "number": 106,
+    "img": "img/tsurus/106.webp",
+    "fullSize": "img/tsurus/full/106.webp",
+    "thumbnail": "img/tsurus/thumbnails/106.webp",
+    "mainColor": "#d7ebed",
+    "mainColorContrast": "#42868c",
+    "location": "Caminito - Buenos Aires. Argentina"
+  },
+  {
+    "number": 105,
+    "img": "img/tsurus/105.webp",
+    "fullSize": "img/tsurus/full/105.webp",
+    "thumbnail": "img/tsurus/thumbnails/105.webp",
+    "mainColor": "#e9e7e3",
+    "mainColorContrast": "#867a63",
+    "location": "Jardim Botânico - Porto Alegre, RS. Brasil"
+  },
+  {
+    "number": 104,
+    "img": "img/tsurus/104.webp",
+    "fullSize": "img/tsurus/full/104.webp",
+    "thumbnail": "img/tsurus/thumbnails/104.webp",
+    "mainColor": "#e9e7e5",
+    "mainColorContrast": "#877971",
+    "location": "Bosque do Alemão - Curitiba, PR. Brasil"
+  },
+  {
+    "number": 103,
+    "img": "img/tsurus/103.webp",
+    "fullSize": "img/tsurus/full/103.webp",
+    "thumbnail": "img/tsurus/thumbnails/103.webp",
+    "mainColor": "#e9e6e7",
+    "mainColorContrast": "#86787d",
+    "location": "Mercado Central - Belo Horizonte, MG. Brasil"
+  },
+  {
+    "number": 102,
+    "img": "img/tsurus/102.webp",
+    "fullSize": "img/tsurus/full/102.webp",
+    "thumbnail": "img/tsurus/thumbnails/102.webp",
+    "mainColor": "#e8e7e6",
+    "mainColorContrast": "#817b77",
+    "location": "Morretes, PR. Brasil"
+  },
+  {
+    "number": 101,
+    "img": "img/tsurus/101.webp",
+    "fullSize": "img/tsurus/full/101.webp",
+    "thumbnail": "img/tsurus/thumbnails/101.webp",
+    "mainColor": "#e3e8e9",
+    "mainColorContrast": "#6e7f81",
+    "location": "Ushuaia, Tierra del Fuego. Argentina"
+  },
+  {
+    "number": 100,
+    "img": "img/tsurus/100.webp",
+    "fullSize": "img/tsurus/full/100.webp",
+    "thumbnail": "img/tsurus/thumbnails/100.webp",
+    "mainColor": "#eae7e4",
+    "mainColorContrast": "#8b7868",
+    "location": "Museu de Ciências Naturais - Porto Alegre, RS. Brasil"
+  },
+  {
+    "number": 99,
+    "img": "img/tsurus/99.webp",
+    "fullSize": "img/tsurus/full/99.webp",
+    "thumbnail": "img/tsurus/thumbnails/99.webp",
+    "mainColor": "#ddeaea",
+    "mainColorContrast": "#5d8284",
+    "location": "Estadio Tomás Adolfo Ducó - Buenos Aires. Argentina"
+  },
+  {
+    "number": 98,
+    "img": "img/tsurus/98.webp",
+    "fullSize": "img/tsurus/full/98.webp",
+    "thumbnail": "img/tsurus/thumbnails/98.webp",
+    "mainColor": "#e1e9e9",
+    "mainColorContrast": "#658182",
+    "location": "Playa Pocitos - Montevideo. Uruguay"
+  },
+  {
+    "number": 97,
+    "img": "img/tsurus/97.webp",
+    "fullSize": "img/tsurus/full/97.webp",
+    "thumbnail": "img/tsurus/thumbnails/97.webp",
+    "mainColor": "#e9e7e7",
+    "mainColorContrast": "#83797d",
+    "location": "Teatro Positivo - Curitiba, PR. Brasil"
+  },
+  {
+    "number": 96,
+    "img": "img/tsurus/96.webp",
+    "fullSize": "img/tsurus/full/96.webp",
+    "thumbnail": "img/tsurus/thumbnails/96.webp",
+    "mainColor": "#e9e7e8",
+    "mainColorContrast": "#84787f",
+    "location": "Aeropuerto Internacional Arturo Merino Benítez - Región Metropolitana. Chile"
+  },
+  {
+    "number": 95,
+    "img": "img/tsurus/95.webp",
+    "fullSize": "img/tsurus/full/95.webp",
+    "thumbnail": "img/tsurus/thumbnails/95.webp",
+    "mainColor": "#eae6e6",
+    "mainColorContrast": "#8d7677",
+    "location": "Monumento ao Expedicionário - Porto Alegre, RS. Brasil"
+  },
+  {
+    "number": 94,
+    "img": "img/tsurus/94.webp",
+    "fullSize": "img/tsurus/full/94.webp",
+    "thumbnail": "img/tsurus/thumbnails/94.webp",
+    "mainColor": "#e2e8e9",
+    "mainColorContrast": "#5e8284",
+    "location": "Museo Histórico Nacional - Buenos Aires. Argentina"
+  },
+  {
+    "number": 93,
+    "img": "img/tsurus/93.webp",
+    "fullSize": "img/tsurus/full/93.webp",
+    "thumbnail": "img/tsurus/thumbnails/93.webp",
+    "mainColor": "#ede6e3",
+    "mainColorContrast": "#997364",
+    "location": "Museu de Arte Brasileira - São Paulo, SP. Brasil"
+  },
+  {
+    "number": 92,
+    "img": "img/tsurus/92.webp",
+    "fullSize": "img/tsurus/full/92.webp",
+    "thumbnail": "img/tsurus/thumbnails/92.webp",
+    "mainColor": "#e8e7e8",
+    "mainColorContrast": "#837981",
+    "location": "Aeropuerto Internacional Presidente Carlos Ibañez del Campo - Punta Arenas, Magallanes. Chile"
+  },
+  {
+    "number": 91,
+    "img": "img/tsurus/91.webp",
+    "fullSize": "img/tsurus/full/91.webp",
+    "thumbnail": "img/tsurus/thumbnails/91.webp",
+    "mainColor": "#e9e7e8",
+    "mainColorContrast": "#847980",
+    "location": "São Paulo, SP. Brasil"
+  },
+  {
+    "number": 90,
+    "img": "img/tsurus/90.webp",
+    "fullSize": "img/tsurus/full/90.webp",
+    "thumbnail": "img/tsurus/thumbnails/90.webp",
+    "mainColor": "#eae6e7",
+    "mainColorContrast": "#8c767a",
+    "location": "Museu de Ciência e Tecnologia PUCRS - Porto Alegre, RS. Brasil"
+  },
+  {
+    "number": 89,
+    "img": "img/tsurus/89.webp",
+    "fullSize": "img/tsurus/full/89.webp",
+    "thumbnail": "img/tsurus/thumbnails/89.webp",
+    "mainColor": "#eee5e6",
+    "mainColorContrast": "#a06f72",
+    "location": "16ª Bienal Internacional de Curitiba - Curitiba, PR. Brasil"
+  },
+  {
+    "number": 88,
+    "img": "img/tsurus/88.webp",
+    "fullSize": "img/tsurus/full/88.webp",
+    "thumbnail": "img/tsurus/thumbnails/88.webp",
+    "mainColor": "#eae6e7",
+    "mainColorContrast": "#8a777b",
+    "location": "Aeropuerto Internacional de Carrasco - Ciudad de la Costa, Canelones. Uruguay"
+  },
+  {
+    "number": 87,
+    "img": "img/tsurus/87.webp",
+    "fullSize": "img/tsurus/full/87.webp",
+    "thumbnail": "img/tsurus/thumbnails/87.webp",
+    "mainColor": "#e1e9eb",
+    "mainColorContrast": "#568291",
+    "location": "Reloj del Puerto - Punta Arenas, Magallanes. Chile"
+  },
+  {
+    "number": 86,
+    "img": "img/tsurus/86.webp",
+    "fullSize": "img/tsurus/full/86.webp",
+    "thumbnail": "img/tsurus/thumbnails/86.webp",
+    "mainColor": "#ebe6e5",
+    "mainColorContrast": "#8f7670",
+    "location": "Porto Alegre, RS. Brasil"
+  },
+  {
+    "number": 85,
+    "img": "img/tsurus/85.webp",
+    "fullSize": "img/tsurus/full/85.webp",
+    "thumbnail": "img/tsurus/thumbnails/85.webp",
+    "mainColor": "#eae6e6",
+    "mainColorContrast": "#8a7776",
+    "location": "Museo Juan Manuel Blanes - Montevideo. Uruguay"
+  },
+  {
+    "number": 84,
+    "img": "img/tsurus/84.webp",
+    "fullSize": "img/tsurus/full/84.webp",
+    "thumbnail": "img/tsurus/thumbnails/84.webp",
+    "mainColor": "#e5e8e7",
+    "mainColorContrast": "#747e7b",
+    "location": "Facultad de Derecho - Buenos Aires. Argentina"
+  },
+  {
     "number": 83,
     "img": "img/tsurus/83.webp",
     "fullSize": "img/tsurus/full/83.webp",
