@@ -24,10 +24,17 @@
 <script src="https://api.mapbox.com/mapbox-gl-js/v3.37.0/mapbox-gl.js"></script>
 <script>
 
+    function parseQueryParam(paramName) {
+        const urlParams = new URLSearchParams(window.location.search);
+        return urlParams.get(paramName);
+    }
+
+    const targetTsuruNumber = parseQueryParam('tsuru');
+
     const data = [
         {{#each tsurus}}
-        { number: "{{paddedNumber}}", location: "{{location.raw}}", thumbnail: "{{pathFromRoot img}}", color: "{{mainColorContrast}}", textColor: "{{mainColor}}", coordinates:"{{coordinates}}",tsuruColor:"{{tsuruColor}}",},
-        {{/each}}
+        { number: "{{paddedNumber}}", location: "{{location.raw}}", thumbnail: "{{pathFromRoot img}}", color: "{{mainColorContrast}}", textColor: "{{mainColor}}", coordinates: "{{coordinates}}", tsuruColor: "{{tsuruColor}}",},
+        {{/each }}
     ];
 
     const modal = document.querySelector('.map-tsuru-modal');
@@ -72,8 +79,15 @@
         };
     }
 
+    const map = new mapboxgl.Map({
+        accessToken: '{{mapboxAccessToken}}',
+        container: 'map',
+        center: [-49.271398, -25.429704],
+        zoom: 12,
+    });
+
     const openTsuruModal = (number) => {
-        const modalData = data.find(({ number: tNumber }) => number === tNumber);
+        const modalData = data.find(({ number: tNumber }) => Number(number) === Number(tNumber));
 
         let locationtext = '';
 
@@ -100,6 +114,7 @@
 
         modal.classList.remove('hidden');
         modal.classList.add('visible')
+
     }
 
     const closeTsuruModal = () => {
@@ -111,12 +126,16 @@
 
     let hoveredPlace;
 
-    const map = new mapboxgl.Map({
-        accessToken: '{{mapboxAccessToken}}',
-        container: 'map',
-        center: [-49.271398, -25.429704],
-        zoom: 12,
-    });
+    let isHoverEnabled;
+
+    const hasNoHover = window.matchMedia('(hover: none)').matches;
+
+    if (hasNoHover) {
+        isHoverEnabled = false;
+    }else{
+        isHoverEnabled = true;
+    }
+
 
     const tsurusWithCoords = data.filter(
         (tsuru) =>
@@ -224,6 +243,9 @@
                         layerId: 'city-label',
                     },
                     handler: (e) => {
+                        if(!isHoverEnabled){
+                            return;
+                        }
                         document.documentElement.style.setProperty('--color', e.feature.properties.color);
                         popup
                             .setLngLat(e.lngLat)
@@ -240,6 +262,25 @@
                 map.on('mouseleave', 'city-label', () => {
                     popup.remove();
                 });
+
+
+                if (targetTsuruNumber) {
+                    const targetTsuru = tsurusWithCoords.find((tsuru) => Number(tsuru.number) === Number(targetTsuruNumber));
+
+                    if (targetTsuru && targetTsuru.coordinates) {
+                        const coords = parseCoords(targetTsuru.coordinates);
+
+                        map.flyTo(
+                            {
+                                center: [
+                                    coords[0], coords[1]
+                                ],
+                                zoom:14
+                            },
+                        );
+                        openTsuruModal(targetTsuruNumber);
+                    }
+                }
             });
 
         }

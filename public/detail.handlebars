@@ -27,5 +27,12 @@
         <h6><span aria-hidden="true">&lt;</span>{{tsuru.location.country}}<span aria-hidden="true">&gt;</span></h6>      
     </section>
 </div>
+{{#if tsuru.mapImage}}
+<div class="detail-map">
+    <a href="/map?tsuru={{tsuru.number}}">
+        <img src="{{pathFromRoot tsuru.mapImage}}" alt="{{tsuru.location.raw}}"  width="600" height="200"/>
+    </a>
+</div>
+{{/if}}
 <script src="/js/details.js"></script>
 {{/layout}}

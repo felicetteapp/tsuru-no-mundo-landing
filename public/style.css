@@ -632,6 +632,32 @@ table.home tbody tr td.number * {
   justify-content: center;
 }
 
+.detail-map{
+  max-width: min(var(--container-width), 100%);
+  margin: 0 auto;
+}
+
+.detail-map a{
+  background: var(--main-color-contrast);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  white-space:nowrap;
+}
+
+.detail-map a:hover{
+}
+
+.detail-map a:hover img{
+  scale:0.95;
+}
+
+.detail-map a img{
+  scale:1;
+  max-width:100%;
+  height:auto;
+}
+
 .detail-container {
   width: 100%;
   padding: 2rem;
