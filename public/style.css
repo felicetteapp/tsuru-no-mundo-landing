@@ -386,8 +386,9 @@ footer.footer a:focus {
   .map-container {
     height: 70svh;
   }
+
   .map-tsuru-modal {
-   
+    width:100%;
     max-width: calc(100% - 2rem);
     max-height: initial;
     top:1rem;
