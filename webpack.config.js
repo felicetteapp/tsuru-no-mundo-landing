@@ -165,7 +165,6 @@ module.exports = {
           globOptions: { ignore: ["**/tsurus/full/**"] },
         },
         { from: "public/fonts", to: "fonts" },
-        { from: "public/data", to: "data" },
         {
           from: "public/favicon.ico",
           to: "favicon.ico",

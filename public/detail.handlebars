@@ -6,7 +6,7 @@
         <a href="{{tsuru.next.url}}">{{tsuru.next.number}}</a>
     </h2>
     <div class="detail-image-container">
-        <img src="{{pathFromRoot tsuru.img}}" alt="{{tsuru.location.raw}}" />
+        <img src="{{pathFromRoot tsuru.img}}" alt="{{tsuru.location.raw}}" width="1080" height="1080" />
         <div class="detail-image-nav-button__container previous">
             <a class="detail-image-nav-button" href="{{tsuru.previous.url}}" tabindex="-1">{{tsuru.previous.number}}&lt;</a>
         </div>
@@ -32,6 +32,14 @@
     <a href="/map?tsuru={{tsuru.number}}">
         <img src="{{pathFromRoot tsuru.mapImage}}" alt="{{tsuru.location.raw}}"  width="600" height="200"/>
     </a>
+</div>
+{{/if}}
+
+{{#if tsuru.extraImages}}
+<div class="detail-extra-images">
+    {{#each tsuru.extraImages}}
+        <img src="{{pathFromRoot this}}" loading="lazy">
+    {{/each}}
 </div>
 {{/if}}
 <script src="/js/details.js"></script>

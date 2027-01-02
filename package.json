@@ -7,7 +7,8 @@
     "build": "webpack --mode production",
     "dev": "webpack  --mode development --watch --progress",
     "serve": "serve dist -l tcp://0.0.0.0:3000",
-    "update:tsurusData": "node utils/tsuruUpdate.cjs"
+    "update:tsurusData": "node utils/tsuruUpdate.cjs",
+    "generate:extra":"node utils/extras.cjs"
   },
   "author": "Facundo Leites",
   "license": "ISC",

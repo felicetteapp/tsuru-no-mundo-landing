@@ -1,13 +1,11 @@
 const path = require("path");
 const fs = require("fs");
 require("dotenv").config();
-const https = require("https");
 const { finished } = require("stream/promises");
 const { Readable } = require("stream");
 const tsuruFrom = 20;
 const tsuruTo = 120;
 const tsurusInfo = getTsurusInfo();
-const listOfImages = [];
 
 const generateMapImage = async (i) => {
   const thumbnailRelativePath = `img/tsurus/map/${i}.webp`;
@@ -41,11 +39,6 @@ const processLoop = async () => {
     generateMapImage(i);
   }
 };
-
-const tsurusInfo = fs.readFileSync(
-  path.join(__dirname, "../public/data/tsurusData.json"),
-  "utf8",
-);
 
 const tsurusInfoParsed = JSON.parse(tsurusInfo);
 
